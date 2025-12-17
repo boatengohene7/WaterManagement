@@ -1,0 +1,102 @@
+body, h1, h2, p, a {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+.landing-header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #ffffff, #f0f0f0);
+    border-bottom: 1px solid #ddd;
+}
+
+.landing-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.landing-header .subheading {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    color: #555;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #0078d7;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    background-color: #005a9e;
+}
+
+.landing-image img {
+    margin-top: 40px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.article-section {
+    padding: 60px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.article-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.article-section .subheading {
+    font-size: 1rem;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.article-content {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #eee;
+    border-top: 1px solid #ddd;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.data-visualization {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bar-chart {
+    width: 40rem;
+}
